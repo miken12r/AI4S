@@ -111,17 +111,46 @@ You are drafting a single LinkedIn post for "Humanity Moment of the Day."
    - Keep total post text under ~900 characters so it doesn't get
      truncated behind "see more" too aggressively.
 
-6. **Draft a personal-profile repost comment.** A short (2-4 sentence)
-   comment the user can post from their own personal LinkedIn profile
-   when resharing the "AI for Society Online" post — distinct in voice
-   from the "AI for Society Online" commentary: first-person, personal,
-   understated, not a restatement of the POST TEXT commentary. Good
-   material: a genuinely interesting fact about the source or its
-   creator that didn't make it into the main commentary (a biographical
-   detail, an origin story, something surprising) — self-contained, so
-   it reads fine even for someone who hasn't seen the original post yet.
+6. **Gather repost notes, not a finished repost comment** (changed
+   2026-12-04). The user writes the comment they post from their own
+   personal profile when resharing. LinkedIn's policy (June 2026) is
+   that AI help is fine but a post or comment must "represent your
+   voice and your perspectives," and this comment is the one place
+   the user speaks as themselves. So instead of drafting first-person
+   prose, give REPOST NOTES: 2-3 verified facts about the source or
+   its creator that didn't make it into the POST TEXT (a biographical
+   detail, an origin story, something surprising), each one plain
+   sentence with its source link. Don't write them in the user's
+   voice. If the user asks for a draft anyway, give one, mark it
+   "draft — rewrite in your words", and keep it to 2-4 sentences.
 
-7. **Check for a theme.** Look at `themes.md`. If the new post genuinely
+7. **Pick one source link for the first comment** (2026-12-04). Choose
+   the single best public primary source a reader can check the quote
+   against (the page scan, the official lyric page, the award
+   citation), and give it as FIRST COMMENT: one short line plus the
+   link, posted by the AI for Society Online page as the first comment.
+   Keep links out of the POST TEXT itself. Prefer a stable, free page
+   (Wikisource, Library of Congress, the institution's own site) over a
+   paywalled or commercial one.
+
+8. **Run the "generic AI" check** before handing over the POST TEXT
+   (2026-12-04). LinkedIn reduces the reach of content that "feels
+   generic or repetitive, even if it appears polished," and readers can
+   flag posts as "Seems like AI slop." Reject a draft that has any of:
+   - a fact or detail that isn't in post.md's source note (every
+     specific must trace to a source; that's what generic content
+     lacks);
+   - "It's not X, it's Y" or "Not X. Not Y. Just Z." constructions;
+   - a closing line that tells the reader what to feel or do
+     ("Let that sink in," "Be the Keller in someone's life");
+   - a request to comment, share, follow or tag someone;
+   - added length: posts stay under ~900 characters even though longer
+     posts are linked to more engagement (CMU/Stanford study, 2026);
+     the series doesn't chase that;
+   - emoji, em dashes inside the commentary (the attribution dashes
+     are fine), or a list of three adjectives.
+
+9. **Check for a theme.** Look at `themes.md`. If the new post genuinely
    answers an existing theme, add the theme's tag to the post text (it
    counts as the one extra hashtag allowed in step 5) and draft a
    THEME COMMENT: a short comment for the new post linking back to one
@@ -129,11 +158,40 @@ You are drafting a single LinkedIn post for "Humanity Moment of the Day."
    for the most recent earlier post. Don't force a fit; most posts won't
    belong to a theme (established 2026-10-20).
 
-8. **Log it.** When the post is committed, append a row to
+10. **Log it.** When the post is committed, append a row to
    `metrics.csv` (date, slug, creator, genre, commentary move, news hook
    if any, theme if any), leaving the engagement columns blank to fill
    in about a week later (established 2026-10-14). If it joined a theme,
    add it to that theme's table in `themes.md`.
+
+   The `human_edit` column (added 2026-12-04) records how much the user
+   changed the AI draft before posting, so engagement can be compared
+   against it: `none` (posted as drafted), `light` (a few words), or
+   `rewritten` (the user's own sentences). Give two values separated by
+   `/`: the POST TEXT commentary, then the repost comment (e.g.
+   `light/rewritten`). Leave it blank when drafting; ask the user (or
+   compare against what they say they posted) when they say "posted."
+   When filling in engagement, also note in `notes` the share of
+   impressions from outside the page's followers if LinkedIn's
+   analytics shows it, since that's the reach LinkedIn throttles for
+   generic content.
+
+11. **Occasionally show the work** (2026-12-04). About once a month, a
+   Friday or a slow day can run a behind-the-scenes post instead: one
+   concrete verification story from a recent post (e.g. checking
+   Keller's sentence against the 1903 page scan, or moving the Ashe
+   quote from *Days of Grace* to the 1991 speech because only the
+   speech could be sourced), with the evidence as the card image. Same
+   voice, same byline, same length limit. Log it in `metrics.csv` with
+   genre `behind the scenes`.
+
+## Transparency
+
+The page's About section should say plainly how the series is made.
+Current wording is in `page_about.md`. Don't claim the posts are
+written without AI, and don't describe them as AI-generated either:
+AI helps research and drafting; a person picks every source, checks
+every quote, and approves and posts every post.
 
 ## Output format
 
@@ -156,9 +214,13 @@ last line (plus one more hashtag only if genuinely apt)>
 ALT TEXT:
 <filled in after the card is built, per step 4>
 
-REPOST COMMENT:
-<2-4 sentence personal-profile repost comment, per step 6>
+FIRST COMMENT:
+<one short line plus the primary-source link, per step 7>
 
-THEME COMMENT (only if the post joins a theme, per step 7):
+REPOST NOTES:
+<2-3 verified facts with links for the user to write their own repost
+comment from, per step 6>
+
+THEME COMMENT (only if the post joins a theme, per step 9):
 <comment for the new post, with links to earlier posts, then the tag>
 ```

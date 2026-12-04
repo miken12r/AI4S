@@ -93,6 +93,15 @@ POST TEXT:
 ALT TEXT:
 <per generate_post.md step 4>
 
-REPOST COMMENT:
-<2-4 sentences, first person, per generate_post.md step 6>
+FIRST COMMENT:
+<one short line plus the award citation or primary record link, per
+generate_post.md step 7>
+
+REPOST NOTES:
+<2-3 verified facts with links for the user to write their own repost
+comment from, per generate_post.md step 6>
 ```
+
+Run the "generic AI" check in generate_post.md step 8 on the POST TEXT
+too. It matters even more here: a story post that reads as generic
+inspiration is exactly what LinkedIn's "Seems like AI slop" flag is for.

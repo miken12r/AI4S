@@ -78,6 +78,15 @@ memoir, letters, or other genuinely first-person-as-author sources
 - **Explaining the quote line by line** — trust the reader.
 - Emoji, exclamation points, and rhetorical questions used as filler.
 
+## The generic-AI check (2026-12-04)
+
+Readers can now flag LinkedIn posts as "Seems like AI slop," and
+LinkedIn limits how far generic content travels beyond the poster's
+network. Run the checklist in `generate_post.md` step 8 on every draft.
+The best defense is specificity: a date, a name, a word from the
+source, a detail a reader could check. Every specific must trace to
+post.md's source note.
+
 ## Output format
 
 ```

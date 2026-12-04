@@ -1,64 +1,66 @@
-date,slug,creator,genre,commentary_move,news_hook,theme,impressions,reactions,comments,reposts,notes
-2026-08-24,sonnys-blues,James Baldwin,fiction,,,,73,1,0,0,
-2026-08-25,on-earth,Ocean Vuong,fiction,,,,40,1,1,1,
-2026-08-26,risk-delight,Jack Gilbert,poetry,,,,100,1,0,1,
-2026-08-27,starry-night-rhone,Vincent van Gogh,art/letters,,,,140,0,1,1,
-2026-08-28,the-thinker,Auguste Rodin,art,,,,121,2,0,1,
-2026-08-31,summers-end,John Prine & Pat McLaughlin,music,,,,43,0,0,1,
-2026-09-01,my-antonia,Willa Cather,fiction,,,,31,0,0,1,
-2026-09-02,isnt-she-lovely,Stevie Wonder,music,,,,69,1,0,1,
-2026-09-03,summer-day,Mary Oliver,poetry,,,,123,1,0,1,
-2026-09-04,working,Studs Terkel,oral history,,,,83,1,0,1,
-2026-09-08,lunchtime,Douglas Adams,fiction,,,,51,0,0,1,
-2026-09-09,tell-ourselves-stories,Joan Didion,essay,,,,35,0,1,0,
-2026-09-10,okeeffe-color-shapes,Georgia O'Keeffe,art,,,,21,1,0,2,
-2026-09-11,no-day-shall-erase,Virgil,poetry (classical),,9/11 anniversary,,31,1,0,1,
-2026-09-14,love-is-lak-de-sea,Zora Neale Hurston,fiction,,,,3,0,0,1,
-2026-09-15,rose-that-grew-from-concrete,Tupac Shakur,poetry/music,,,,39,0,1,0,
-2026-09-16,passion-inexcusable,Ludwig van Beethoven (attributed),music,,,,6,0,0,1,
-2026-09-17,anonymous-was-a-woman,Virginia Woolf,essay,,,,9,0,0,1,
-2026-09-21,vitality-life-force,Martha Graham,dance,,,,50,0,1,0,
-2026-09-22,second-spring,Albert Camus,drama,,,,35,0,1,0,
-2026-09-23,doubt-and-uncertainty,Richard Feynman,science,,,,59,0,1,0,
-2026-09-25,you-make-it,Ansel Adams,photography,,,#OnAttention,66,0,1,0,
-2026-09-28,attention-is-generosity,Simone Weil,philosophy,,,#OnAttention,41,2,1,1,
-2026-09-30,measure-of-our-lives,Toni Morrison,lecture,,,,27,0,1,0,
-2026-10-01,mother-art,Frank Lloyd Wright,architecture,,,,20,1,1,0,
-2026-10-02,play-what-not-there,Miles Davis,music,,,,39,0,1,0,
-2026-10-05,art-guarantee-sanity,Louise Bourgeois,art,biographical,,,47,1,1,1,
-2026-10-06,love-the-questions,Rainer Maria Rilke,letters,biographical,,,59,1,1,0,
-2026-10-07,carry-your-heart,e.e. cummings,poetry,craft,,,31,1,1,0,
-2026-10-08,man-on-fire,Anne Carson,poetry (interview),juxtaposition,Nobel Prize,,44,1,1,0,
-2026-10-09,remember-to-recount,Gabriel García Márquez,memoir,craft,,,40,1,1,0,
-2026-10-12,remember-the-sky,Joy Harjo,poetry,juxtaposition/open note,Columbus / Indigenous Peoples' Day,,41,1,1,0,
-2026-10-13,never-avert-eyes,Akira Kurosawa,film,biographical,,#OnAttention,113,0,1,0,partial: under a week old at 2026-10-19 export
-2026-10-14,no-fear,Nina Simone,music (interview),craft,,,57,1,1,0,partial: under a week old at 2026-10-19 export
-2026-10-15,beauty-of-the-earth,Rachel Carson,nature writing,biographical,,#OnAttention,21,0,1,0,partial: under a week old at 2026-10-19 export
-2026-10-16,syndrome-k,"Borromeo, Sacerdoti, Father Maurizio (Mishnah on card)",courage & kindness,open note,Rome roundup anniversary,,34,1,1,0,partial: under a week old at 2026-10-19 export
-2026-10-19,measure-him-right,Lorraine Hansberry,drama,craft,,,,,,,
-2026-10-20,autumn-leaves,Rabindranath Tagore,poetry,juxtaposition,,,,,,,quote at top of post text (first test); alt text added
-2026-10-21,larger-reality,Ursula K. Le Guin,speech,biographical,Le Guin birthday (b. 1929),,,,,,quote at top of post text
-2026-10-22,you-are-a-marvel,Pablo Casals,music (memoir),context,Casals death anniversary (d. 1973),,,,,,quote at top of post text
-2026-10-23,the-chimney,Matthew Clark (Carnegie Medal),courage & kindness,open note,Carnegie Medal awards (2026-09-21),,,,,,factual headline on card (no quote)
-2026-10-26,songs-of-hope,Mahalia Jackson,music (memoir),craft,Mahalia Jackson birthday (b. 1911),,,,,,quote at top of post text
-2026-10-27,our-escort,Chinua Achebe,fiction,juxtaposition,,,,,,,quote at top of post text
-2026-10-28,i-dont-know,Wisława Szymborska,lecture (poet),context,,,,,,,quote at top of post text; fits candidate #OnQuestions (tag unchecked)
-2026-10-29,serenity,Luis Barragán,architecture,context,,,,,,,quote at top of post text
-2026-10-30,her-own-practice,Navi Pillay (Nobel Peace Prize),courage & kindness,open note,Nobel Peace Prize announced 2026-10-09,,,,,,factual headline on card (no quote); scenic card (Table Mountain)
-2026-11-03,do-it-backwards,Katherine Johnson,science,juxtaposition,,,,,,,first people-led card (NASA 1962 photo; split layout); quote at top of post text
-2026-11-05,top-drawers,Dorothea Lange,photography (oral history),biographical,,,,,,,people-led card (LOC 1936 photo; split layout); quote at top of post text
-2026-11-06,off-the-litter,Desmond Doss (Medal of Honor),courage & kindness,open note,Veterans Day (2026-11-11),,,,,,factual headline on card; people-led card (US Army 1945 photo; split layout)
-2026-11-09,thats-home,Carl Sagan,science writing,biographical,Sagan birthday (b. 1934),,,,,,people-led card (NASA/JPL photo; split layout); quote verified via NASA page only (book scan unsearchable)
-2026-11-10,gold-thread,Han Kang,poetry (Nobel lecture),juxtaposition,,,,,,,people-led card (CC BY-SA 4.0 photo; split layout); poem written at age 8
-2026-11-11,sudden-silence,Kurt Vonnegut,fiction,context,Veterans Day + Vonnegut birthday (b. 1922),,,,,,people-led card (LOC Gotfryd 1965 photo; split layout); quote at top of post text
-2026-11-12,invisible-things,Rivane Neuenschwander,art (interview),context,,#OnAttention,,,,,human-presence card (Unsplash hand with bubbles; no licensed artist photo); user's namesake; repost comment as drafted plus @mentions of family
-2026-11-13,four-women,"Claudette Colvin, Aurelia Browder, Susie McDonald, Mary Louise Smith (Browder v. Gayle)",courage & kindness,open note,Browder v. Gayle 70th anniversary (1956-11-13),,,,,,people-led card (Colvin 1953 photo; split layout); Colvin quote on card from Radio Diaries/NPR
-2026-11-16,fig-tree,José Saramago,fiction (Nobel lecture),biographical,Saramago birthday (b. 1922),,,,,,people-led card (CC BY-SA 2.0 photo; split layout); quote at top of post text
-2026-11-17,most-personal,Martin Scorsese (quoted by Bong Joon Ho),film (Oscar speech),juxtaposition,Scorsese birthday (b. 1942),,,,,,people-led card (CC BY-SA 4.0 photo; split layout); quote at top of post text
-2026-11-18,practicing-living,Martha Graham,dance (radio essay),context,,,,,,,people-led card (CC BY 4.0 UCLA photo; split layout); first dance source; quote at top of post text
-2026-11-19,little-note,Abraham Lincoln,speech (history),context,Gettysburg Address anniversary,,,,,,people-led card (PD 1863 Gardner photo; split layout)
-2026-11-20,the-current,Gamble Rogers (Carnegie Medal),courage & kindness,open note,Carnegie Hero Fund feature (2026-11-16),,,,,,place card (CC BY-SA 3.0 photo of the beach now named for him; no licensed portrait); first folk musician
-2026-11-23,unhistoric-acts,George Eliot,fiction,craft,Eliot birthday (b. 1819-11-22),,,,,,people-led card (PD BnF c.1865 albumen photo; split layout); first Victorian novelist
-2026-11-24,endless-forms,Charles Darwin,science writing,biographical,Origin of Species publication anniversary (1859-11-24),,,,,,people-led card (PD Maull & Fox c.1854 photo; split layout photo right)
-2026-12-01,serve-others,Arthur Ashe,speech (commencement),context,World AIDS Day,,,,,,people-led card (CC0 Nationaal Archief 1975 photo; split layout photo right); first athlete; quote credited to 1991 speech per Quote Investigator (not Days of Grace)
-2026-12-02,both-sides,Joni Mitchell,music,juxtaposition,,,,,,,people-led card (CC0 LoC 2023 Gershwin Prize photo; split layout); lyric card; first popular music since 10-26
+date,slug,creator,genre,commentary_move,news_hook,theme,impressions,reactions,comments,reposts,notes,human_edit
+2026-08-24,sonnys-blues,James Baldwin,fiction,,,,73,1,0,0,,
+2026-08-25,on-earth,Ocean Vuong,fiction,,,,40,1,1,1,,
+2026-08-26,risk-delight,Jack Gilbert,poetry,,,,100,1,0,1,,
+2026-08-27,starry-night-rhone,Vincent van Gogh,art/letters,,,,140,0,1,1,,
+2026-08-28,the-thinker,Auguste Rodin,art,,,,121,2,0,1,,
+2026-08-31,summers-end,John Prine & Pat McLaughlin,music,,,,43,0,0,1,,
+2026-09-01,my-antonia,Willa Cather,fiction,,,,31,0,0,1,,
+2026-09-02,isnt-she-lovely,Stevie Wonder,music,,,,69,1,0,1,,
+2026-09-03,summer-day,Mary Oliver,poetry,,,,123,1,0,1,,
+2026-09-04,working,Studs Terkel,oral history,,,,83,1,0,1,,
+2026-09-08,lunchtime,Douglas Adams,fiction,,,,51,0,0,1,,
+2026-09-09,tell-ourselves-stories,Joan Didion,essay,,,,35,0,1,0,,
+2026-09-10,okeeffe-color-shapes,Georgia O'Keeffe,art,,,,21,1,0,2,,
+2026-09-11,no-day-shall-erase,Virgil,poetry (classical),,9/11 anniversary,,31,1,0,1,,
+2026-09-14,love-is-lak-de-sea,Zora Neale Hurston,fiction,,,,3,0,0,1,,
+2026-09-15,rose-that-grew-from-concrete,Tupac Shakur,poetry/music,,,,39,0,1,0,,
+2026-09-16,passion-inexcusable,Ludwig van Beethoven (attributed),music,,,,6,0,0,1,,
+2026-09-17,anonymous-was-a-woman,Virginia Woolf,essay,,,,9,0,0,1,,
+2026-09-21,vitality-life-force,Martha Graham,dance,,,,50,0,1,0,,
+2026-09-22,second-spring,Albert Camus,drama,,,,35,0,1,0,,
+2026-09-23,doubt-and-uncertainty,Richard Feynman,science,,,,59,0,1,0,,
+2026-09-25,you-make-it,Ansel Adams,photography,,,#OnAttention,66,0,1,0,,
+2026-09-28,attention-is-generosity,Simone Weil,philosophy,,,#OnAttention,41,2,1,1,,
+2026-09-30,measure-of-our-lives,Toni Morrison,lecture,,,,27,0,1,0,,
+2026-10-01,mother-art,Frank Lloyd Wright,architecture,,,,20,1,1,0,,
+2026-10-02,play-what-not-there,Miles Davis,music,,,,39,0,1,0,,
+2026-10-05,art-guarantee-sanity,Louise Bourgeois,art,biographical,,,47,1,1,1,,
+2026-10-06,love-the-questions,Rainer Maria Rilke,letters,biographical,,,59,1,1,0,,
+2026-10-07,carry-your-heart,e.e. cummings,poetry,craft,,,31,1,1,0,,
+2026-10-08,man-on-fire,Anne Carson,poetry (interview),juxtaposition,Nobel Prize,,44,1,1,0,,
+2026-10-09,remember-to-recount,Gabriel García Márquez,memoir,craft,,,40,1,1,0,,
+2026-10-12,remember-the-sky,Joy Harjo,poetry,juxtaposition/open note,Columbus / Indigenous Peoples' Day,,41,1,1,0,,
+2026-10-13,never-avert-eyes,Akira Kurosawa,film,biographical,,#OnAttention,113,0,1,0,partial: under a week old at 2026-10-19 export,
+2026-10-14,no-fear,Nina Simone,music (interview),craft,,,57,1,1,0,partial: under a week old at 2026-10-19 export,
+2026-10-15,beauty-of-the-earth,Rachel Carson,nature writing,biographical,,#OnAttention,21,0,1,0,partial: under a week old at 2026-10-19 export,
+2026-10-16,syndrome-k,"Borromeo, Sacerdoti, Father Maurizio (Mishnah on card)",courage & kindness,open note,Rome roundup anniversary,,34,1,1,0,partial: under a week old at 2026-10-19 export,
+2026-10-19,measure-him-right,Lorraine Hansberry,drama,craft,,,,,,,,
+2026-10-20,autumn-leaves,Rabindranath Tagore,poetry,juxtaposition,,,,,,,quote at top of post text (first test); alt text added,
+2026-10-21,larger-reality,Ursula K. Le Guin,speech,biographical,Le Guin birthday (b. 1929),,,,,,quote at top of post text,
+2026-10-22,you-are-a-marvel,Pablo Casals,music (memoir),context,Casals death anniversary (d. 1973),,,,,,quote at top of post text,
+2026-10-23,the-chimney,Matthew Clark (Carnegie Medal),courage & kindness,open note,Carnegie Medal awards (2026-09-21),,,,,,factual headline on card (no quote),
+2026-10-26,songs-of-hope,Mahalia Jackson,music (memoir),craft,Mahalia Jackson birthday (b. 1911),,,,,,quote at top of post text,
+2026-10-27,our-escort,Chinua Achebe,fiction,juxtaposition,,,,,,,quote at top of post text,
+2026-10-28,i-dont-know,Wisława Szymborska,lecture (poet),context,,,,,,,quote at top of post text; fits candidate #OnQuestions (tag unchecked),
+2026-10-29,serenity,Luis Barragán,architecture,context,,,,,,,quote at top of post text,
+2026-10-30,her-own-practice,Navi Pillay (Nobel Peace Prize),courage & kindness,open note,Nobel Peace Prize announced 2026-10-09,,,,,,factual headline on card (no quote); scenic card (Table Mountain),
+2026-11-03,do-it-backwards,Katherine Johnson,science,juxtaposition,,,,,,,first people-led card (NASA 1962 photo; split layout); quote at top of post text,
+2026-11-05,top-drawers,Dorothea Lange,photography (oral history),biographical,,,,,,,people-led card (LOC 1936 photo; split layout); quote at top of post text,
+2026-11-06,off-the-litter,Desmond Doss (Medal of Honor),courage & kindness,open note,Veterans Day (2026-11-11),,,,,,factual headline on card; people-led card (US Army 1945 photo; split layout),
+2026-11-09,thats-home,Carl Sagan,science writing,biographical,Sagan birthday (b. 1934),,,,,,people-led card (NASA/JPL photo; split layout); quote verified via NASA page only (book scan unsearchable),
+2026-11-10,gold-thread,Han Kang,poetry (Nobel lecture),juxtaposition,,,,,,,people-led card (CC BY-SA 4.0 photo; split layout); poem written at age 8,
+2026-11-11,sudden-silence,Kurt Vonnegut,fiction,context,Veterans Day + Vonnegut birthday (b. 1922),,,,,,people-led card (LOC Gotfryd 1965 photo; split layout); quote at top of post text,
+2026-11-12,invisible-things,Rivane Neuenschwander,art (interview),context,,#OnAttention,,,,,human-presence card (Unsplash hand with bubbles; no licensed artist photo); user's namesake; repost comment as drafted plus @mentions of family,
+2026-11-13,four-women,"Claudette Colvin, Aurelia Browder, Susie McDonald, Mary Louise Smith (Browder v. Gayle)",courage & kindness,open note,Browder v. Gayle 70th anniversary (1956-11-13),,,,,,people-led card (Colvin 1953 photo; split layout); Colvin quote on card from Radio Diaries/NPR,
+2026-11-16,fig-tree,José Saramago,fiction (Nobel lecture),biographical,Saramago birthday (b. 1922),,,,,,people-led card (CC BY-SA 2.0 photo; split layout); quote at top of post text,
+2026-11-17,most-personal,Martin Scorsese (quoted by Bong Joon Ho),film (Oscar speech),juxtaposition,Scorsese birthday (b. 1942),,,,,,people-led card (CC BY-SA 4.0 photo; split layout); quote at top of post text,
+2026-11-18,practicing-living,Martha Graham,dance (radio essay),context,,,,,,,people-led card (CC BY 4.0 UCLA photo; split layout); first dance source; quote at top of post text,
+2026-11-19,little-note,Abraham Lincoln,speech (history),context,Gettysburg Address anniversary,,,,,,people-led card (PD 1863 Gardner photo; split layout),
+2026-11-20,the-current,Gamble Rogers (Carnegie Medal),courage & kindness,open note,Carnegie Hero Fund feature (2026-11-16),,,,,,place card (CC BY-SA 3.0 photo of the beach now named for him; no licensed portrait); first folk musician,
+2026-11-23,unhistoric-acts,George Eliot,fiction,craft,Eliot birthday (b. 1819-11-22),,,,,,people-led card (PD BnF c.1865 albumen photo; split layout); first Victorian novelist,
+2026-11-24,endless-forms,Charles Darwin,science writing,biographical,Origin of Species publication anniversary (1859-11-24),,,,,,people-led card (PD Maull & Fox c.1854 photo; split layout photo right),
+2026-12-01,serve-others,Arthur Ashe,speech (commencement),context,World AIDS Day,,,,,,people-led card (CC0 Nationaal Archief 1975 photo; split layout photo right); first athlete; quote credited to 1991 speech per Quote Investigator (not Days of Grace),
+2026-12-02,both-sides,Joni Mitchell,music,juxtaposition,,,,,,,people-led card (CC0 LoC 2023 Gershwin Prize photo; split layout); lyric card; first popular music since 10-26,
+2026-12-03,living-word,Helen Keller,memoir,context,International Day of Persons with Disabilities,,,,,,people-led card (CC0 Rijksmuseum c.1898 Keller & Sullivan photo; split layout); first disability-related post; quote verified on validated Wikisource facsimile; personal comment (not a repost) used drafted repost text,none/none
+2026-12-04,last-message,Vincent Coleman (Halifax Explosion),courage & kindness,open note,Halifax Explosion 109th anniversary (1917-12-06),,,,,,event card (Nova Scotia Archives 1917 blast-cloud photo; no usable portrait; split layout); first post under 2026-12-04 workflow (first comment link; repost notes),none/light
